@@ -158,25 +158,21 @@ http://localhost:8080
 #### 1. Dashboard
 
 ![Dashboard](dashbord.png)
-<img width="1592" height="245" alt="dashbord" src="https://github.com/user-attachments/assets/c0e43c93-5395-4b9c-a2d6-81ff9ee2187a" />
 
 
 #### 2. Employee Registration
 
 ![Employee Registration](employee%20registration.png)
-<img width="1573" height="380" alt="employee registration" src="https://github.com/user-attachments/assets/7a8d775e-7b9f-43a4-b1e9-afc78620d79e" />
 
 
 #### 3. Employee Records
 
 ![Employee Records](employeee%20records.png)
-<img width="1572" height="318" alt="employee reports" src="https://github.com/user-attachments/assets/48bd02f7-f9df-48f7-a063-468fb09e0d04" />
 
 
 #### 4. Employee Reports
 
 ![Employee Reports](employee%20reports.png)
-<img width="1601" height="481" alt="employeee records" src="https://github.com/user-attachments/assets/4501355f-196f-48b4-b314-db8603f47a0c" />
 
 
 ## GitHub Repository
